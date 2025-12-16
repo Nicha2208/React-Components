@@ -1,0 +1,22 @@
+.temperatures-variables{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+.temperatures-container{
+    border: 1px solid;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin: 0 0 0.5rem 0;
+    background-color: white;
+}
+
+.title{
+    color: blue
+}
+
+.temps-display {
+    display: flex;
+    justify-content: space-between;
+}

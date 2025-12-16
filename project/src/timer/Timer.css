@@ -1,0 +1,27 @@
+.Timer-container{
+    border: 1px solid;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin: 0 0 0.5rem 0;
+    background-color: lightslategray;
+}
+
+.title{
+    color: white
+}
+
+.Timer-display{
+    border-radius: 0.5rem;
+    border: 2px solid;
+    text-align: right;
+    font-size: xx-large;
+    font-weight: bold;
+    font-weight: 14rem;
+    padding: 0.25rem 0.25rem;
+}
+
+.Timer-button{
+    display: flex;
+    gap: 0.5rem;
+    justify-content: space-between;
+}
